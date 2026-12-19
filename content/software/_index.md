@@ -27,9 +27,9 @@ sections:
     id: current-software
     content:
       title: Current Software
-      subtitle: High-fidelity tools for fluid-driven and dynamic fracture
+      subtitle: High-fidelity tools for mixed-mode, fluid-driven, and dynamic fracture
       text: ""
-      count: 2
+      count: 3
       filters:
         tag: Current Software
       archive:

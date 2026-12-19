@@ -607,6 +607,25 @@ $gil-sand: #f7f5f2;
   }
 }
 
+@media (min-width: 768px) {
+  .gil-news .view-card:has(> a > .img-hover-zoom) {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-rows: repeat(3, auto) 1fr;
+    column-gap: 1.5rem;
+
+    > * {
+      grid-column: 1;
+    }
+
+    > a:has(> .img-hover-zoom) {
+      grid-column: 2;
+      grid-row: 1 / -1;
+      align-self: center;
+    }
+  }
+}
+
 .gil-cta {
   text-align: center;
 
